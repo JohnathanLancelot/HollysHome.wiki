@@ -22,11 +22,11 @@ Figure 1. Still of an animated mouse asset. Retrieved from https://assetstore.un
 
 2.2 Target Audience
 
-## [3 Gameplay Overview](https://github.com/JohnathanLancelot/HollysHome/wiki/_new#_hrwrmihi5aqd)	
+## [3 Gameplay Overview](https://github.com/JohnathanLancelot/HollysHome/wiki/3.-Gameplay-Overview)	
 
-[3.1 Core Functionality / Mechanisms](https://github.com/JohnathanLancelot/HollysHome/wiki/_new#_x2q834o2jk6h)	
+3.1 Core Functionality / Mechanisms
 
-[3.2 Supporting Functionality / Mechanisms](https://github.com/JohnathanLancelot/HollysHome/wiki/_new#_gb45j1aza3dr)	
+3.2 Supporting Functionality / Mechanisms
 
 ## [4 UI](https://github.com/JohnathanLancelot/HollysHome/wiki/_new#_bge5ehayyn6b)
 
