@@ -18,7 +18,7 @@ The mouse can pick up nesting materials (such as paper, rags, pillow stuffing et
 If the mouse can survive 5 in-game days and is able to complete her nest, she has baby mice and the game ends – the player having won the game.
 
 
-##3.2 Supporting Functionality / Mechanisms
+## 3.2 Supporting Functionality / Mechanisms
 ### Mouse Baits
 Mouse bait kills the mouse / ends the game if it is eaten. This is an additional challenge / obstacle for the player as the mouse is tempted by and must be steered away from the baits.
 
