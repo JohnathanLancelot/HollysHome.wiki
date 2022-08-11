@@ -30,4 +30,4 @@ _Figure 1_. Still of an animated mouse asset. Retrieved from https://assetstore.
 
 ## [4 UI](https://github.com/JohnathanLancelot/HollysHome/wiki/4.-UI)
 
-## [5 Bibliography](https://github.com/JohnathanLancelot/HollysHome/wiki/_new#_ycumh6ahcs8w)
+## [5 Bibliography](https://github.com/JohnathanLancelot/HollysHome/wiki/Bibliography)
