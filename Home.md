@@ -8,13 +8,13 @@ Figure 1. Still of an animated mouse asset. Retrieved from https://assetstore.un
 
 <br><br>
 
-## [1 Executive Summary](https://github.com/JohnathanLancelot/HollysHome/wiki/_new#_djj64iz4kqw7)
+## [1 Executive Summary](https://github.com/JohnathanLancelot/HollysHome/wiki/1.-Executive-Summary)
 
-[1.1 Mission Statement](https://github.com/JohnathanLancelot/HollysHome/wiki/_new#_neye0sqmuait)
+1.1 Mission Statement
 
-[1.2 High Concept](https://github.com/JohnathanLancelot/HollysHome/wiki/_new#_tb5v5k9tuhje)
+1.2 High Concept
 
-[1.3 Unique Selling Points](https://github.com/JohnathanLancelot/HollysHome/wiki/_new#_4urt438djh1j)
+1.3 Unique Selling Points
 
 ## [2 Project Parameters](https://github.com/JohnathanLancelot/HollysHome/wiki/_new#_r0ii1tszceia)	
 
