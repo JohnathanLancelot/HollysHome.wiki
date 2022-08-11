@@ -8,7 +8,6 @@ Figure 1. Still of an animated mouse asset. Retrieved from https://assetstore.un
 
 
 
-
 ## [1 Executive Summary](https://github.com/JohnathanLancelot/HollysHome/wiki/_new#_djj64iz4kqw7)
 
 [1.1 Mission Statement](https://github.com/JohnathanLancelot/HollysHome/wiki/_new#_neye0sqmuait)
